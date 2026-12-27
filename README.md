@@ -6,8 +6,8 @@
 
 > Native Windows toast notifications for DeepSeek Harness (DSH) on Windows — one notice per task, silence while a goal auto-continues.
 
-<!-- 发布前把一张真实弹窗截图放到 docs/screenshot.png，并取消下一行注释 -->
-<!-- ![DSH 任务完成 Toast 截图](docs/screenshot.png) -->
+
+![DSH 任务完成 Toast 截图](docs/screenshot.png)
 
 ## 为什么需要它
 
