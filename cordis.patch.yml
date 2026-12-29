@@ -1,4 +1,4 @@
 # Observer-only Windows toast notifications for DSH turns.
 - insert:
     - id: dsh-windows-toast
-      name: '@local/dsh-windows-toast'
+      name: 'dsh-windows-toast'
